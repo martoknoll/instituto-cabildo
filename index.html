@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4B1F72">
+  <meta name="description" content="Instituto Cabildo estudia los desafíos de Buenos Aires, propone soluciones y piensa la ciudad del futuro.">
+  <title>Instituto Cabildo — Pensar la ciudad, transformar Buenos Aires</title>
+  <style>
+    :root{--violet:#4B1F72;--violet-deep:#32104f;--lavender:#F3EEF8;--paper:#fbf9fc;--ink:#261e2c;--muted:#746b78;--line:#ddd4e4;--gold:#d6b978;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif;--max:1280px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55}a{color:inherit}button,input,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 56px));margin:auto}.eyebrow{display:flex;align-items:center;gap:11px;text-transform:uppercase;letter-spacing:.15em;font-size:.7rem;font-weight:700}.eyebrow:before{content:"";width:25px;height:1px;background:currentColor}.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.04em}
+    .topline{background:var(--violet-deep);color:#e9e0ef;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase}.topline .wrap{min-height:33px;display:flex;align-items:center;justify-content:space-between}.topline a{text-decoration:none}
+    header{position:sticky;top:0;z-index:20;background:rgba(251,249,252,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(75,31,114,.13)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:30px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}.brand-mark{width:39px;height:39px}.brand-name{font-family:var(--serif);font-size:1.08rem;line-height:1.05;color:var(--violet);letter-spacing:-.03em}.brand-name small{display:block;font:700 .57rem var(--sans);text-transform:uppercase;letter-spacing:.18em;margin-top:5px}.navlinks{display:flex;align-items:center;gap:clamp(14px,2vw,30px)}.navlinks a{text-decoration:none;font-size:.78rem;color:#4b4350;transition:color .2s}.navlinks a:hover{color:var(--violet)}.nav-contact{border:1px solid var(--violet)!important;color:var(--violet)!important;padding:10px 15px;text-transform:uppercase;letter-spacing:.1em;font-size:.67rem!important}
+    .hero{background:var(--violet);color:var(--lavender);overflow:hidden;position:relative}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;background-image:radial-gradient(rgba(255,255,255,.7) .6px,transparent .6px);background-size:6px 6px;mask-image:linear-gradient(90deg,transparent,black)}.hero-grid{min-height:600px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:42px;padding-top:58px;padding-bottom:70px;position:relative;z-index:1}.hero-copy{max-width:650px;padding:25px 0}.hero .eyebrow{color:#dfd1e9}.hero h1{font-size:clamp(3.3rem,6.3vw,6.5rem);line-height:.98;margin:27px 0 23px;max-width:700px}.hero h1 em{color:#d7c0e8;font-style:italic}.hero-lead{font-family:var(--serif);font-size:clamp(1.08rem,1.7vw,1.38rem);line-height:1.5;max-width:540px;color:#e9e1ef}.hero-actions{display:flex;align-items:center;gap:24px;margin-top:34px}.button{display:inline-flex;align-items:center;gap:15px;padding:14px 20px;text-decoration:none;text-transform:uppercase;font-size:.69rem;letter-spacing:.13em;font-weight:700;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px)}.button-light{background:var(--lavender);color:var(--violet)}.text-link{font-size:.78rem;text-decoration:none;border-bottom:1px solid #a88aba;padding:0 0 4px}
+    .hero-art{position:relative;min-height:438px;display:grid;place-items:center}.art-ring{position:absolute;width:min(98%,510px);aspect-ratio:1;border:1px solid rgba(243,238,248,.25);border-radius:50%}.art-ring:before,.art-ring:after{content:"";position:absolute;inset:18px;border:1px solid rgba(243,238,248,.18);border-radius:50%}.art-ring:after{inset:44px}.city-card{position:relative;width:min(92%,520px);background:#f5f1f7;color:var(--violet);padding:17px 17px 20px;box-shadow:0 24px 70px #1c082b55;transform:rotate(1deg)}.city-card svg{display:block;width:100%;height:auto;background:#e9e1ef}.city-caption{display:flex;justify-content:space-between;align-items:center;padding:15px 5px 0;text-transform:uppercase;letter-spacing:.12em;font-size:.62rem}.city-caption strong{font-family:var(--serif);font-size:1rem;letter-spacing:0;text-transform:none;font-weight:400}.hero-index{position:absolute;right:2%;bottom:3%;font:italic 1rem var(--serif);color:#d7c0e8}
+    .marquee{border-bottom:1px solid var(--line);background:#fff}.marquee-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:65px;text-transform:uppercase;font-size:.64rem;letter-spacing:.14em;color:var(--violet)}.marquee span{display:flex;align-items:center;gap:15px}.marquee i{font-style:normal;color:#aa95b9;font-size:1.2rem}
+    section{scroll-margin-top:100px}.intro{padding:116px 0 106px}.intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw}.intro h2{font-size:clamp(2.5rem,4.1vw,4.6rem);line-height:1.02;margin:20px 0}.intro-body{padding-top:29px}.intro-body p{font:1.18rem/1.75 var(--serif);max-width:700px;margin:0 0 20px}.intro-body .subtle{font: .84rem/1.7 var(--sans);color:var(--muted);max-width:650px}.inline-arrow{display:inline-flex;align-items:center;gap:14px;color:var(--violet);text-transform:uppercase;text-decoration:none;font-size:.69rem;letter-spacing:.12em;font-weight:bold;margin-top:15px}.inline-arrow b{font-size:1.15rem;font-weight:400;transition:transform .2s}.inline-arrow:hover b{transform:translateX(5px)}
+    .areas{background:var(--lavender);padding:83px 0 91px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:38px}.section-head h2{font-size:clamp(2.5rem,4.3vw,4.2rem);line-height:1;margin:15px 0 0}.section-head p{max-width:400px;font-size:.86rem;color:var(--muted);margin:0}.area-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #cec1d7}.area{padding:27px 26px 20px 0;border-bottom:1px solid #cec1d7;min-height:179px}.area:not(:nth-child(3n)){border-right:1px solid #cec1d7}.area:nth-child(3n+2),.area:nth-child(3n){padding-left:26px}.area-index{color:#8b7597;font:italic .9rem var(--serif)}.area h3{font:1.55rem var(--serif);margin:16px 0 8px;color:var(--violet)}.area p{font-size:.8rem;color:#615868;max-width:310px;margin:0}
+    .content-section{padding:104px 0 110px}.content-section.alt{background:#fff}.section-title{font:clamp(2.7rem,5vw,5rem)/.98 var(--serif);letter-spacing:-.045em;margin:15px 0}.section-intro{max-width:560px;font-size:.88rem;color:var(--muted);margin:15px 0 0}.section-head .inline-arrow{margin-bottom:7px}
+    .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px;margin-top:43px}.feature-card{position:relative;display:block;min-height:400px;overflow:hidden;background:var(--violet);color:white;text-decoration:none;isolation:isolate}.feature-under{position:absolute;inset:0;padding:25px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#65398a,#32104f)}.feature-under:after{content:"↗";position:absolute;right:24px;bottom:15px;font-size:2.1rem;font-family:var(--serif);color:#d9c5e6}.feature-under .overline{font-size:.65rem;text-transform:uppercase;letter-spacing:.15em;color:#d6c6e0}.feature-under h3{font:2rem/1.12 var(--serif);max-width:290px;margin:12px 0}.feature-under p{font-size:.79rem;color:#e2d8e8;max-width:270px;margin:0}.feature-photo{position:absolute;inset:0;z-index:2;clip-path:circle(150% at 0 0);transition:clip-path .85s cubic-bezier(.22,.68,0,1),transform .85s cubic-bezier(.22,.68,0,1);transform-origin:top left}.feature-photo img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.75)}.feature-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(35,15,48,.02),rgba(35,15,48,.38))}.feature-card:hover .feature-photo,.feature-card:focus-visible .feature-photo,.feature-card:focus-within .feature-photo{clip-path:circle(0 at 0 0);transform:rotate(-4deg) scale(1.08)}.photo-tag{position:absolute;z-index:3;left:22px;bottom:22px;color:white;text-transform:uppercase;letter-spacing:.13em;font-size:.66rem}.card-foot{position:absolute;z-index:4;inset:auto 0 0;padding:19px 22px;display:flex;align-items:center;justify-content:space-between;color:white;background:linear-gradient(transparent,rgba(22,9,31,.7))}.card-foot strong{font:1.3rem var(--serif);font-weight:400}.card-foot span{font-size:.67rem;letter-spacing:.12em;text-transform:uppercase}
+    .news-list{border-top:1px solid var(--line);margin-top:42px}.news-item{display:grid;grid-template-columns:150px 1fr 100px;gap:25px;align-items:center;border-bottom:1px solid var(--line);padding:24px 0;text-decoration:none}.news-date{font:italic .95rem var(--serif);color:var(--muted)}.news-item h3{font:1.55rem var(--serif);margin:0 0 4px}.news-item p{margin:0;color:var(--muted);font-size:.8rem}.news-arrow{font:1.6rem var(--serif);text-align:right;color:var(--violet);transition:transform .2s}.news-item:hover .news-arrow{transform:translateX(5px)}
+    .activities{background:var(--violet);color:var(--lavender);padding:100px 0}.activities .section-intro{color:#d8c9e1}.activities .section-head h2{color:var(--lavender)}.activity-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:42px}.activity{border:1px solid #9b7bae;padding:26px;min-height:223px;display:grid;grid-template-columns:80px 1fr;gap:22px;align-items:start;transition:background .25s,transform .25s}.activity:hover{background:#57247e;transform:translateY(-3px)}.date-block{text-align:center;border:1px solid #aa91ba;padding:11px 8px;color:#eee6f2}.date-block b{display:block;font:2.1rem var(--serif);line-height:1}.date-block small{display:block;text-transform:uppercase;font-size:.58rem;letter-spacing:.13em;margin-top:7px}.activity h3{font:1.65rem/1.12 var(--serif);margin:2px 0 10px}.activity p{font-size:.79rem;color:#ddd1e6;margin:0 0 15px}.activity a{font-size:.66rem;text-transform:uppercase;letter-spacing:.12em;color:#e5d4ef}
+    .social{padding:91px 0}.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.social h2{font:clamp(2.5rem,4.5vw,4.8rem)/.98 var(--serif);margin:18px 0}.social p{font-size:.87rem;color:var(--muted);max-width:480px}.social-links{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.social-links a{display:flex;justify-content:space-between;padding:17px 12px 17px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--violet);font:1.15rem var(--serif)}.social-links a:nth-child(odd){margin-right:22px}.social-links span{font: .8rem var(--sans);color:#8b7597}
+    .contact{padding:92px 0;background:#e9e1ef}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.contact h2{font:clamp(3rem,5vw,5.4rem)/.98 var(--serif);margin:17px 0}.contact p{max-width:450px;color:#615868;font-size:.87rem}.contact-note{padding:27px;background:var(--paper);border-left:3px solid var(--violet);font:1.25rem/1.5 var(--serif);color:var(--violet)}.contact-note small{display:block;font: .68rem var(--sans);text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin-top:15px}
+    footer{background:var(--violet-deep);color:#e4d9ec;padding:33px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{font:1.1rem var(--serif)}footer p{font-size:.67rem;color:#c4b2d0;margin:5px 0 0}footer a{font-size:.7rem;text-decoration:none;color:#e4d9ec}
+    .edit-toggle{position:fixed;bottom:18px;right:18px;z-index:50;border:0;background:#24102f;color:white;padding:12px 16px;border-radius:3px;font-size:.7rem;letter-spacing:.06em;box-shadow:0 6px 24px #1c102344;cursor:pointer}.edit-bar{position:fixed;z-index:49;bottom:0;left:0;right:0;background:#fff;color:var(--ink);padding:13px 24px;box-shadow:0 -5px 22px #1e0c2b22;display:none;align-items:center;justify-content:center;gap:15px;font-size:.75rem}.edit-bar.show{display:flex}.edit-bar button{border:0;background:var(--violet);color:#fff;padding:9px 14px;cursor:pointer}.edit-bar button.secondary{background:#eee8f1;color:var(--violet)}body.is-editing [data-editable]{outline:1px dashed #bc8c25;outline-offset:3px;cursor:text}body.is-editing [data-editable]:focus{outline:2px solid #bc8c25;background:#fff9df;color:#251a2b}.toast{position:fixed;z-index:60;left:50%;bottom:76px;transform:translateX(-50%);background:#22102c;color:white;padding:11px 17px;border-radius:3px;font-size:.75rem;opacity:0;pointer-events:none;transition:opacity .2s}.toast.show{opacity:1}
+    @media(max-width:930px){.nav{height:auto;min-height:76px;flex-wrap:wrap;padding:14px 0}.navlinks{order:3;width:100%;overflow:auto;padding-bottom:8px}.navlinks a{white-space:nowrap}.hero-grid{grid-template-columns:1fr 1fr;gap:18px;min-height:550px}.hero-art{min-height:350px}.city-card{width:100%}.area-grid{grid-template-columns:repeat(2,1fr)}.area:not(:nth-child(3n)){border-right:0}.area:nth-child(3n+2),.area:nth-child(3n){padding-left:0}.area:nth-child(odd){border-right:1px solid #cec1d7;padding-right:20px}.area:nth-child(even){padding-left:20px}.card-grid{gap:12px}.feature-card{min-height:340px}.feature-under h3{font-size:1.6rem}}
+    @media(max-width:650px){.wrap{width:min(100% - 36px,var(--max))}.topline .wrap{justify-content:center}.topline span:last-child{display:none}.nav{gap:7px}.brand-mark{width:34px}.navlinks{gap:19px}.navlinks a{font-size:.73rem}.nav-contact{padding:8px 11px!important}.hero-grid{grid-template-columns:1fr;padding-top:38px;padding-bottom:34px;gap:0}.hero-copy{padding:14px 0 0}.hero h1{font-size:clamp(3.3rem,15vw,5.1rem)}.hero-lead{font-size:1.1rem}.hero-art{min-height:315px;margin-top:-2px}.city-card{width:min(88%,470px)}.hero-index{right:2%;bottom:2%}.marquee-inner{justify-content:flex-start;overflow:hidden;white-space:nowrap;min-height:55px}.marquee-inner span:nth-child(n+4){display:none}.intro{padding:78px 0}.intro-grid{grid-template-columns:1fr;gap:10px}.intro-body{padding-top:0}.intro-body p{font-size:1.07rem}.areas,.content-section{padding:75px 0}.section-head{align-items:flex-start;flex-direction:column;margin-bottom:28px}.section-head .inline-arrow{margin-top:0}.area-grid{grid-template-columns:1fr}.area{min-height:auto;padding:20px 0!important;border-right:0!important}.area h3{margin:10px 0 5px}.card-grid{grid-template-columns:1fr;margin-top:30px;gap:14px}.feature-card{min-height:390px}.feature-under h3{font-size:2rem}.news-item{grid-template-columns:84px 1fr 18px;gap:12px;padding:18px 0}.news-item h3{font-size:1.25rem}.news-item p{font-size:.73rem}.news-date{font-size:.8rem}.news-arrow{font-size:1.3rem}.activities{padding:74px 0}.activity-grid{grid-template-columns:1fr;gap:12px;margin-top:30px}.activity{min-height:190px;padding:20px;grid-template-columns:64px 1fr;gap:15px}.date-block b{font-size:1.8rem}.activity h3{font-size:1.45rem}.social{padding:72px 0}.social-grid,.contact-grid{grid-template-columns:1fr;gap:28px}.social-links{grid-template-columns:1fr 1fr}.contact{padding:72px 0}.contact-note{font-size:1.1rem}.footer-row{align-items:flex-start;flex-direction:column}.edit-bar{flex-wrap:wrap;padding:12px 15px;gap:8px}.edit-bar span{width:100%;text-align:center}.edit-toggle{bottom:14px;right:12px}body.is-editing .edit-toggle{bottom:77px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topline"><div class="wrap"><span>Buenos Aires · Argentina</span><span>Ideas públicas para una ciudad mejor</span></div></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Instituto Cabildo, inicio">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="#4B1F72" stroke-width="1.5"/><path d="M10 34h28M12 31h24M14 30V20h20v10M12 19h24l-12-8zM19 29v-6a5 5 0 0 1 10 0v6M17 15h14M22 8h4m-2-4v5" fill="none" stroke="#4B1F72" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand-name">Instituto Cabildo<small>Ciudad · Ideas · Futuro</small></span>
+      </a>
+      <nav class="navlinks" aria-label="Navegación principal">
+        <a href="#nosotros">Quiénes somos</a><a href="#articulos">Artículos</a><a href="#noticias">Noticias</a><a href="#actividades">Actividades</a><a href="#redes">Redes</a>
+        <a class="nav-contact" href="#contacto">Contactanos <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow" data-editable>Ideas para la Buenos Aires que viene</div>
+          <h1 class="serif" data-editable>Una ciudad que se piensa, <em>se transforma.</em></h1>
+          <p class="hero-lead" data-editable>Estudiamos los desafíos de Buenos Aires y trabajamos en soluciones para construir una ciudad más habitable, dinámica y preparada para el futuro.</p>
+          <div class="hero-actions"><a class="button button-light" href="#nosotros">Conocé el Instituto <span>↗</span></a><a class="text-link" href="#articulos">Explorá nuestras ideas</a></div>
+        </div>
+        <div class="hero-art" aria-label="Ilustración lineal del Cabildo de Buenos Aires">
+          <div class="art-ring"></div>
+          <div class="city-card">
+            <svg viewBox="0 0 720 440" role="img" aria-label="Fachada frontal ilustrada del Cabildo de Buenos Aires">
+              <rect width="720" height="440" fill="#e9e1ef"/>
+              <g fill="none" stroke="#4B1F72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M76 353h568M88 345h544M94 345V229h532v116M83 229h554M97 220h526M101 211h518"/>
+                <path d="M103 211l9-16h496l9 16M117 194v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17m16-17v17"/>
+                <path d="M111 229v116m498-116v116M127 229v116m466-116v116M143 229v116m434-116v116M159 229v116m402-116v116M175 229v116m370-116v116M191 229v116m338-116v116M207 229v116m306-116v116M223 229v116m274-116v116M239 229v116m242-116v116M255 229v116m210-116v116M271 229v116m178-116v116M287 229v116m146-116v116M303 229v116m114-116v116M319 229v116m82-116v116M335 229v116m50-116v116M351 229v116m18-116v116"/>
+                <path d="M117 343v-41a20 20 0 0 1 40 0v41m45 0v-41a20 20 0 0 1 40 0v41m45 0v-48a22 22 0 0 1 44 0v48m44 0v-48a22 22 0 0 1 44 0v48m45 0v-41a20 20 0 0 1 40 0v41m45 0v-41a20 20 0 0 1 40 0v41"/>
+                <path d="M267 229v-35a25 25 0 0 1 50 0v35m136 0v-35a25 25 0 0 1 50 0v35M345 229v-48a25 25 0 0 1 50 0v48"/>
+                <path d="M331 185V125h58v60M326 125h68m-63-8h58m-52-52h46v52h-46zm-7-7h60M336 58q24-33 48 0M330 58h60M341 54a19 19 0 0 1 38 0M351 117v-14a9 9 0 0 1 18 0v14M330 110h60"/>
+                <circle cx="360" cy="141" r="8"/><path d="M360 134v8l4 3M358 43h4m-2-18v18m-5-12h10"/>
+                <path d="M286 173q30 0 47-19 12-14 27-14t27 14q17 19 47 19v20H286zM293 174q24 1 41-17 16-17 26-17t26 17q17 18 41 17M283 197h154"/>
+                <path d="M284 173v-18l7-9 7 9v18m125 0v-18l7-9 7 9v18M282 177h20m125 0h20"/>
+              </g>
+              <path d="M351 25h18" stroke="#4B1F72" stroke-width="2"/><path d="M360 24v-13" stroke="#4B1F72" stroke-width="2"/>
+              <path d="M361 12h25v6h-25z" fill="#75b9df"/><path d="M361 18h25v6h-25z" fill="#fff"/>
+              <path d="M361 24h25v6h-25z" fill="#75b9df"/>
+              <path d="M94 354h532" stroke="#4B1F72" stroke-width="4"/>
+            </svg>
+            <div class="city-caption"><strong data-editable>Buenos Aires, en perspectiva</strong><span>01 / Ciudad</span></div>
+          </div>
+          <span class="hero-index">Un lugar para pensar lo común.</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="Temas de trabajo"><div class="wrap marquee-inner"><span>Espacio público <i>✳</i></span><span>Movilidad <i>✳</i></span><span>Desarrollo urbano <i>✳</i></span><span>Innovación <i>✳</i></span></div></div>
+
+    <section class="intro wrap" id="nosotros">
+      <div class="intro-grid">
+        <div><div class="eyebrow">Quiénes somos</div><h2 class="serif" data-editable>Pensar la ciudad desde sus desafíos reales.</h2></div>
+        <div class="intro-body"><p data-editable>Instituto Cabildo es un espacio de investigación y propuestas dedicado a Buenos Aires. Miramos la ciudad tal como es, escuchamos a quienes la viven y buscamos ideas que puedan convertirse en soluciones concretas.</p><p class="subtle" data-editable>Reunimos conocimiento, experiencia y distintas miradas para abrir conversaciones sobre las decisiones que definen la vida urbana y el futuro de la Ciudad.</p><a class="inline-arrow" href="#ejes">Conocé nuestros ejes <b>→</b></a></div>
+      </div>
+    </section>
+
+    <section class="areas" id="ejes">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Qué nos ocupa</div><h2 class="serif">La ciudad, en todas sus escalas.</h2></div><p>Una agenda urbana amplia, conectada con los problemas cotidianos y las posibilidades de transformación.</p></div>
+        <div class="area-grid">
+          <article class="area"><span class="area-index">01 / Espacio público</span><h3 data-editable>Calles para encontrarnos</h3><p data-editable>Calidad, seguridad y nuevos usos para los espacios que compartimos.</p></article>
+          <article class="area"><span class="area-index">02 / Movilidad</span><h3 data-editable>Moverse mejor</h3><p data-editable>Alternativas para una movilidad accesible, eficiente y conectada.</p></article>
+          <article class="area"><span class="area-index">03 / Vivienda</span><h3 data-editable>Habitar Buenos Aires</h3><p data-editable>Acceso, desarrollo y oportunidades para vivir en la Ciudad.</p></article>
+          <article class="area"><span class="area-index">04 / Desarrollo</span><h3 data-editable>Una economía urbana viva</h3><p data-editable>Comercio, empleo y actividad en cada barrio.</p></article>
+          <article class="area"><span class="area-index">05 / Ambiente</span><h3 data-editable>Una ciudad más resiliente</h3><p data-editable>Infraestructura verde y adaptación a los cambios del clima.</p></article>
+          <article class="area"><span class="area-index">06 / Futuro</span><h3 data-editable>Innovar para transformar</h3><p data-editable>Tecnología y gestión para una ciudad que funciona mejor.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="articulos">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Ideas y análisis</div><h2 class="section-title">Artículos</h2><p class="section-intro">Investigaciones, argumentos y propuestas para entender mejor los desafíos urbanos de Buenos Aires.</p></div><a class="inline-arrow" href="#articulos">Ver todos los artículos <b>→</b></a></div>
+        <div class="card-grid">
+          <a class="feature-card" href="#contacto"><div class="feature-under"><span class="overline">Movilidad · Análisis</span><div><h3 data-editable>¿Cómo se mueve una ciudad que cambia?</h3><p data-editable>Un primer acercamiento a los desafíos de conectar barrios, tiempos y oportunidades.</p></div></div><div class="feature-photo"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Avenida urbana vista entre edificios" loading="lazy"></div><div class="card-foot"><strong>Leer artículo</strong><span>01 ↗</span></div></a>
+          <a class="feature-card" href="#contacto"><div class="feature-under"><span class="overline">Espacio público · Ideas</span><div><h3 data-editable>La vereda también es ciudad</h3><p data-editable>Qué cuentan las veredas sobre la vida de nuestros barrios y cómo podemos mejorarlas.</p></div></div><div class="feature-photo"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Detalle de arquitectura urbana" loading="lazy"></div><div class="card-foot"><strong>Leer artículo</strong><span>02 ↗</span></div></a>
+          <a class="feature-card" href="#contacto"><div class="feature-under"><span class="overline">Ciudad futura · Debate</span><div><h3 data-editable>Buenos Aires, dentro de veinte años</h3><p data-editable>Preguntas para empezar a imaginar una ciudad más abierta, simple y habitable.</p></div></div><div class="feature-photo"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Horizonte urbano al atardecer" loading="lazy"></div><div class="card-foot"><strong>Leer artículo</strong><span>03 ↗</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section alt" id="noticias">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">En movimiento</div><h2 class="section-title">Noticias</h2><p class="section-intro">Novedades del Instituto, nuevas investigaciones y conversaciones que queremos compartir.</p></div><a class="inline-arrow" href="#noticias">Todas las novedades <b>→</b></a></div>
+        <div class="news-list">
+          <a class="news-item" href="#contacto"><time class="news-date">Próximamente</time><div><h3 data-editable>Presentamos una agenda para pensar la Ciudad</h3><p data-editable>Una invitación a conversar sobre los temas que van a definir el futuro de Buenos Aires.</p></div><span class="news-arrow">↗</span></a>
+          <a class="news-item" href="#contacto"><time class="news-date">Próximamente</time><div><h3 data-editable>Nuevas ideas para los desafíos urbanos</h3><p data-editable>Estamos preparando los primeros análisis y propuestas del Instituto.</p></div><span class="news-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="activities" id="actividades">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Encontrarnos</div><h2 class="section-title">Actividades</h2><p class="section-intro">Espacios para intercambiar miradas, compartir conocimiento y pensar soluciones en conjunto.</p></div><a class="inline-arrow" href="#contacto" style="color:#f3eef8">Ver agenda <b>→</b></a></div>
+        <div class="activity-grid">
+          <article class="activity"><div class="date-block"><b>—</b><small>Fecha a confirmar</small></div><div><h3 data-editable>Conversaciones sobre la ciudad</h3><p data-editable>Un ciclo abierto para escuchar distintas perspectivas sobre Buenos Aires y su futuro.</p><a href="#contacto">Próximamente ↗</a></div></article>
+          <article class="activity"><div class="date-block"><b>—</b><small>Fecha a confirmar</small></div><div><h3 data-editable>Ideas urbanas en común</h3><p data-editable>Encuentros de trabajo para compartir diagnósticos y poner propuestas en movimiento.</p><a href="#contacto">Próximamente ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="social" id="redes">
+      <div class="wrap social-grid">
+        <div><div class="eyebrow">Sigamos la conversación</div><h2 data-editable>La ciudad se piensa entre todos.</h2><p data-editable>Pronto vamos a compartir investigaciones, ideas y actividades en nuestras redes.</p></div>
+        <div class="social-links"><a href="#redes">Instagram <span>↗</span></a><a href="#redes">LinkedIn <span>↗</span></a><a href="#redes">X <span>↗</span></a><a href="#redes">YouTube <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div class="wrap contact-grid">
+        <div><div class="eyebrow">Contactanos</div><h2 data-editable>Las buenas ideas empiezan con una conversación.</h2><p data-editable>Estamos preparando nuestros canales de contacto. Muy pronto vas a poder escribirnos y conocer más sobre el trabajo del Instituto.</p></div>
+        <div class="contact-note" data-editable>¿Tenés una idea, una pregunta o una propuesta para la Ciudad? Nos va a interesar conocerla.<small>Instituto Cabildo · Buenos Aires</small></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><div><div class="footer-brand">Instituto Cabildo</div><p>Ideas públicas para una ciudad mejor.</p></div><a href="#inicio">Volver al inicio ↑</a><p>© <span id="year"></span> Instituto Cabildo</p></div></footer>
+
+  <button class="edit-toggle" id="editToggle" type="button" aria-label="Activar edición local">✎ Editar prototipo</button>
+  <div class="edit-bar" id="editBar"><span>Edición de demostración: los cambios se guardan solo en este navegador.</span><button id="saveEdit" type="button">Guardar cambios</button><button class="secondary" id="resetEdit" type="button">Restablecer textos</button><button class="secondary" id="closeEdit" type="button">Cerrar edición</button></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function(){
+      var editKey='instituto-cabildo-prototype-copy-v1';
+      var editables=Array.prototype.slice.call(document.querySelectorAll('[data-editable]'));
+      var toggle=document.getElementById('editToggle'), bar=document.getElementById('editBar'), toast=document.getElementById('toast'), timer;
+      document.getElementById('year').textContent=new Date().getFullYear();
+      function restore(){
+        try{
+          var saved=JSON.parse(localStorage.getItem(editKey)||'{}');
+          editables.forEach(function(el,i){if(Object.prototype.hasOwnProperty.call(saved,i))el.textContent=saved[i];});
+        }catch(e){}
+      }
+      function notify(message){toast.textContent=message;toast.classList.add('show');clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2600);}
+      function setEditing(active){
+        document.body.classList.toggle('is-editing',active);
+        editables.forEach(function(el){el.contentEditable=active?'true':'false';el.spellcheck=active;});
+        bar.classList.toggle('show',active);
+        toggle.textContent=active?'✎ Edición activa':'✎ Editar prototipo';
+        toggle.setAttribute('aria-label',active?'Salir del modo edición':'Activar edición local');
+      }
+      restore();
+      toggle.addEventListener('click',function(){setEditing(!document.body.classList.contains('is-editing'));if(!document.body.classList.contains('is-editing'))notify('Edición cerrada.');});
+      document.getElementById('saveEdit').addEventListener('click',function(){
+        var values={};editables.forEach(function(el,i){values[i]=el.textContent;});
+        try{localStorage.setItem(editKey,JSON.stringify(values));notify('Cambios guardados en este navegador.');}catch(e){notify('No se pudieron guardar los cambios.');}
+      });
+      document.getElementById('resetEdit').addEventListener('click',function(){
+        if(window.confirm('¿Restablecer los textos de muestra en este navegador?')){localStorage.removeItem(editKey);window.location.reload();}
+      });
+      document.getElementById('closeEdit').addEventListener('click',function(){setEditing(false);});
+    })();
+  </script>
+</body>
+</html>
